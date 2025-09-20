@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@plugin './hero.ts';
+/* Note: You may need to change the path to fit your project structure */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+* {
+  box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (max-width: 900px) {
+  html { font-size: 15px }
+}
+
+@media screen and (max-width: 678px) {
+  html { font-size: 14px }
+}
+
+@media screen and (max-width: 444px) {
+  html { font-size: 13px }
+}
+
+@media screen and (max-width: 300px) {
+  html { font-size: 12px }
+}
+
+@media screen and (max-width: 250px) {
+  html { font-size: 11px }
+}
