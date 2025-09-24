@@ -15,7 +15,8 @@ export const Bar = () => {
 
     const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        addTask(value!);
+        if (value?.trim().length! <= 1) return;
+        addTask(value?.trim()!);
         setValue('');
     }
 
@@ -28,11 +29,12 @@ export const Bar = () => {
                 <Form onSubmit={handleSubmit}>
                     <Between>
                         <Input
+                            autoFocus
                             size="sm"
                             variant="bordered"
+                            color="success"
                             autoComplete="off"
-                            autoFocus
-                            label="Escribe una tarea"
+                            placeholder="Escribe algo para no olvidarlo"
                             value={value}
                             onChange={handleChange}
                         />

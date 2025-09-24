@@ -17,7 +17,7 @@ export const Menu = () => {
                         <Button isIconOnly size="sm" variant="flat"><IoCalendarNumberOutline /></Button>
                     </PopoverTrigger>
                     <PopoverContent>
-                        <Calendar aria-label="Calendar" value={today(getLocalTimeZone())} className="bg-transparent" />
+                        <Calendar aria-label="Calendar" color="success" value={today(getLocalTimeZone())} className="bg-transparent" />
                     </PopoverContent>
                 </Popover>
                 <CustomButtonIcon variant="flat" onPress={changeTheme}>
